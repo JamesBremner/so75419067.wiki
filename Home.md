@@ -39,12 +39,13 @@ The first line specifies the calculation required.  It must contain
 format paths
 l 1 2
 l 2 3
-l 2 4
+l 1 4
 l 4 3
 s 1
-t 4
+t 3
 c 2
-c 3
+c 4
+
 
 
 ```
